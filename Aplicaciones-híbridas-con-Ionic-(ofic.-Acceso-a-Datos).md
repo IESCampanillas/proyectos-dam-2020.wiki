@@ -14,11 +14,16 @@ A continuación se especifican los requisitos mínimos que debe incluir la aplic
 * Clase/s y/o interfaz/interfaces.
 * Promesa/s y/o observable/s.
 * Estilos propios.
-* Ventana/s modal/es.
+* Ventana/s modal/es y/o ventanas emergentes de tipo alert.
+* Almacenamiento de datos de manera local con Ionic Storage.
+* Almacenamiento en una base de datos, preferiblemente Firestore de Firebase aunque puede ser otra base de datos si se justifica convenientemente.
+* Autenticación de usuarios, preferiblemente con Firebase pero puede ser con otro sistema si se justifica convenientemente.
 
-## Acceso a los datos
-
-La persistencia se puede realizar mediante el almacenamiento local y/o una base de datos como Firebase. Otra opción no excluyente es hacer uso de una API realizada en Java, PHP o cualquier otro lenguaje de backend que acceda a una Base de Datos que puede ser relacional o NoSQL. En cualquier caso, se debe documentar convenientemente la opción elegida. 
+De forma opcional, la aplicación puede incluir:
+* Uso de la cámara de fotos con Capacitor.
+* Consumo de APIs de terceros.
+* Otras funcionalidades que no se hayan visto en clase.
+* Geolocalización.
 
 ## Aplicación instalable
 
