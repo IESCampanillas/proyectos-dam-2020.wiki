@@ -20,7 +20,7 @@
 
 * Obligatoriamente se entrega una versión preliminar (check point) con el código, la APK y el enlace a un vídeo explicando versión preliminar, indicando qué hay hecho y qué falta. La fecha tope es el **lunes 11 de mayo a las 12.00 del medio día**. Si no se entrega, el proyecto estará suspenso.
 
-* Debe haber un mínimo 6 proyectos en Android nativo y un mínimo de 6 proyectos en Ionic. Si hay conflicto, desempata la fecha y hora del último commit realizado en el índice de proyectos.
+* Debe haber un **mínimo 6 proyectos en Android nativo** y un **mínimo de 6 proyectos en Ionic**. Si hay conflicto, desempata la fecha y hora del último commit realizado en el índice de proyectos.
 
 * El que así lo desee, puede hacer las dos aplicaciones (nativa e híbrida), pero ambas deben cumplir los requisitos mínimos.
 
