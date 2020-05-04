@@ -9,21 +9,20 @@
   * Presentación en formato PDF.
   * Enlace al video descriptivo
   * Enlace a la aplicación en caso de que ésta se encuentre publicada en alguna plataforma.
-
-* Se valorará positivamente la claridad, estructuración, eficiencia y comentarios del código.
-
-* El proyecto debe contar con dos partes. La primera, **una aplicación móvil**, desarrollada con **Android nativo** o mediante una aplicación híbrida con **Ionic**. El proyecto también deberá tener una **parte de administración** (aplicación de escritorio o web).
-
-* El contenido se descargará en la máquina del profesor cuando finalice el plazo de entrega de proyectos, **el 14 de junio a las 23.59**. Proyectos no entregados a esa hora, suspensos y a diciembre.
-
-* La exposición se realizará en la máquina de clase (prohibido utilizar otro equipo), por lo que el alumno será responsable de que todo funcione correctamente en el momento de la exposición. Si, debido a negligencia del alumno, en el momento de la exposición no funciona el proyecto, el alumno suspenderá proyecto y pasará a presentarlo en diciembre. 
-
-* Obligatoriamente se entrega una versión preliminar (check point) con el código, la APK y el enlace a un vídeo explicando versión preliminar, indicando qué hay hecho y qué falta. La fecha tope es el **lunes 11 de mayo a las 12.00 del medio día**. Si no se entrega, el proyecto estará suspenso.
+  * Vídeo de 5 minútos máximo, donde el alumno exponga brevemente su proyecto y muestre su funcionamiento.
 
 * Debe haber un **mínimo 6 proyectos en Android nativo** y un **mínimo de 6 proyectos en Ionic**. Si hay conflicto, desempata la fecha y hora del último commit realizado en el índice de proyectos.
 
 * El que así lo desee, puede hacer las dos aplicaciones (nativa e híbrida), pero ambas deben cumplir los requisitos mínimos.
 
-* Hay 10 minutos para cada exposición y 5 minutos para preguntas.
+* Se valorará positivamente la claridad, estructuración, eficiencia y comentarios del código.
+
+* El plazo de entrega de proyectos finaliza _sine die_ el **viernes 12 de junio a las 23.59**. Aquellos proyectos que no se hayan entregado a esa hora, estarán suspensos y tendrán que presentarse en la convocatoria extraordinaria de diciembre.
+
+* Dadas las circunstancias excepcionales en las que nos encontramos, entregado el proyecto, el alumnado deberá realizar su exposición a través de videoconferencia, para lo cual se le citará previamente para un día y una hora específicas. El alumno será responsable de que todo funcione correctamente en el momento de la exposición. Si, debido a negligencia del alumno, en el momento de la exposición no funciona el proyecto, el alumno suspenderá proyecto y pasará a presentarlo en diciembre. 
+
+* Cada exposición tendrá una duración de 10 minutos, de los cuales 5 serán para preguntas por parte del profesorado.
 
 * Es muy importante hacer una introducción diciendo el nombre de la aplicación y de qué trata en una frase, antes de pasar a los detalles técnicos. Se puede enseñar código, pero solo fragmentos y si realmente son cosas de interés.
+
+* Obligatoriamente se entrega una versión preliminar (check point) con el código, la APK y el enlace a un vídeo explicando versión preliminar, indicando qué hay hecho y qué falta. La fecha tope es el **lunes 11 de mayo a las 12.00 del medio día**. Si no se entrega, el proyecto estará suspenso.
