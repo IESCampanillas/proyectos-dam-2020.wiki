@@ -25,4 +25,6 @@
 
 * Es muy importante hacer una introducción diciendo el nombre de la aplicación y de qué trata en una frase, antes de pasar a los detalles técnicos. Se puede enseñar código, pero solo fragmentos y si realmente son cosas de interés.
 
+* Durante el proceso de desarrollo, **obligatoriamente** deberá actualizarse el repositorio de Github semanalmente, indicando en el **README**, a modo de diario de trabajo, los avances que se han producido durante la semana en curso. Se deberán añadir: histórico de tareas realizadas, bibliografía utilizada, enlaces a tutoriales o documentación, esquemas de bases de datos, esquemas de diseño (mockups), etc.
+
 * Obligatoriamente se entrega una versión preliminar (check point) con el código, la APK y el enlace a un vídeo explicando versión preliminar, indicando qué hay hecho y qué falta. La fecha tope es el **lunes 11 de mayo a las 12.00 del medio día**. Si no se entrega, el proyecto estará suspenso.
