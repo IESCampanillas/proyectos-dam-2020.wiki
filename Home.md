@@ -1,6 +1,9 @@
 # Criterios generales
 
-* Se debe crear una **aplicación para dispositivos móviles**, una **landing page** para esa misma aplicación y se deben cubrir los **requisitos que se piden en el módulo [Sistemas de Gestión Empresarial](https://github.com/IESCampanillas/proyectos-dam-2020/wiki/Sistemas-de-Gesti%C3%B3n-Empresarial)**.
+* Para el Proyecto Final de Ciclo es obligatorio realizar lo que se indica en los siguientes apartados:
+  - Aplicación para dispositivos móviles.
+  - Landing page de la aplicación realizada.
+  - Se deben cubrir los requisitos que se piden en el módulo [Sistemas de Gestión Empresarial](https://github.com/IESCampanillas/proyectos-dam-2020/wiki/Sistemas-de-Gesti%C3%B3n-Empresarial).
 * Es obligatorio subir el proyecto a **GitHub**. El repositorio debe contener lo siguiente:
   * Código fuente de la aplicación
   * Título
