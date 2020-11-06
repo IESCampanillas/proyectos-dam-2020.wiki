@@ -14,7 +14,7 @@
   * Presentación en formato PDF.
   * Enlace al video descriptivo
   * Enlace a la aplicación en caso de que ésta se encuentre publicada en alguna plataforma.
-  * Vídeo de 5 minútos máximo, donde el alumno exponga brevemente su proyecto y muestre su funcionamiento.
+  * Vídeo de 5 minutos máximo, donde el alumno exponga brevemente su proyecto y muestre su funcionamiento.
 
 * Debe haber un **mínimo 6 proyectos en Android nativo** y un **mínimo de 6 proyectos en Ionic**. Si hay conflicto, desempata la fecha y hora del último commit realizado en el índice de proyectos.
 
@@ -22,7 +22,7 @@
 
 * Se valorará positivamente la claridad, estructuración, eficiencia y comentarios del código.
 
-* El plazo de entrega de proyectos finaliza _sine die_ el **viernes 12 de junio a las 23.59**. Aquellos proyectos que no se hayan entregado a esa hora, estarán suspensos y tendrán que presentarse en la convocatoria extraordinaria de diciembre.
+* La fecha de entrega de proyectos se publicará próximamente.
 
 * Dadas las circunstancias excepcionales en las que nos encontramos, entregado el proyecto, el alumnado deberá realizar su exposición a través de videoconferencia, para lo cual se le citará previamente para un día y una hora específicas. El alumno será responsable de que todo funcione correctamente en el momento de la exposición. Si, debido a negligencia del alumno, en el momento de la exposición no funciona el proyecto, el alumno suspenderá proyecto y pasará a presentarlo en diciembre. 
 
@@ -32,4 +32,3 @@
 
 * Durante el proceso de desarrollo, **obligatoriamente** deberá actualizarse el repositorio de Github semanalmente, indicando en el **README**, a modo de diario de trabajo, los avances que se han producido durante la semana en curso. Se deberán añadir: histórico de tareas realizadas, bibliografía utilizada, enlaces a tutoriales o documentación, esquemas de bases de datos, esquemas de diseño (mockups), etc.
 
-* Obligatoriamente se entrega una versión preliminar (check point) con el código, la APK y el enlace a un vídeo explicando versión preliminar, indicando qué hay hecho y qué falta. La fecha tope es el **lunes 11 de mayo a las 12.00 del medio día**. Si no se entrega, el proyecto estará suspenso.
