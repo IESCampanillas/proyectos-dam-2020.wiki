@@ -3,6 +3,7 @@
 * Para el Proyecto Final de Ciclo es obligatorio realizar lo que se indica en los siguientes apartados:
   - Aplicación para dispositivos móviles.
   - Landing page de la aplicación realizada.
+  - La aplicación debe tener una parte de administración o gestión a la que solo se puede acceder mediante el rol correspondiente. Por ejemplo, si la aplicación móvil que se hace es un planificador de bodas, debe haber también una parte de administración para poder administrar el contenido: banquetes, regalos, etc.
   - Se deben cubrir los requisitos que se piden en el módulo [Sistemas de Gestión Empresarial](https://github.com/IESCampanillas/proyectos-dam-2020/wiki/Sistemas-de-Gesti%C3%B3n-Empresarial).
 * Es obligatorio subir el proyecto a **GitHub**. El repositorio debe contener lo siguiente:
   * Código fuente de la aplicación
