@@ -1,7 +1,7 @@
 # Criterios generales
 
 * Para el Proyecto Final de Ciclo es obligatorio realizar lo que se indica en los siguientes apartados:
-  - Aplicación para dispositivos móviles.
+  - Aplicación para dispositivos móviles. Se puede elegir entre dos tecnologías, a saber, se puede implementar mediante Android nativo o bien, se puede hacer una aplicación híbrida con Ionic (y generar la apk para Android). 
   - Landing page de la aplicación realizada.
   - La aplicación debe contar con una parte de administración o gestión a la que solo se puede acceder mediante el rol correspondiente. Por ejemplo, si la aplicación móvil que se hace es un planificador de bodas, debe haber también una parte de administración para poder gestionar el contenido: banquetes, regalos, etc. Esta parte de gestión se puede realizar con tecnología web, mediante aplicación de escritorio o incluso con tecnología móvil.
   - Se deben cubrir los requisitos que se piden en el módulo [Sistemas de Gestión Empresarial](https://github.com/IESCampanillas/proyectos-dam-2020/wiki/Sistemas-de-Gesti%C3%B3n-Empresarial).
