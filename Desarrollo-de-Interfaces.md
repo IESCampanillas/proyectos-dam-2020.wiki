@@ -9,6 +9,11 @@ Los criterios mínimos para el proyecto integrado en el módulo “Desarrollo de
 
 Crear una Landing Page para el proyecto como presentación del proyecto o descripción de la aplicación con los siguientes requisitos:  
 
+## Planificación Interfaz
+
+* Crear el prototipo de la landing page con Adobe XD, explicando las técnicas de composición aplicadas: paleta de colores, posicionamientos, pesos visuales, tipos de fuentes, elementos de accesibilidad y usabilidad, rejilla utilizada...
+
+
 ## CSS3
 
 * Utilizar la hoja de estilos CSS3 para dar formato a la interfaz, no se podrá utilizar ningún tipo de Framework tipo Bootstrap, Materialize, UIKit...
@@ -19,11 +24,11 @@ Crear una Landing Page para el proyecto como presentación del proyecto o descri
 
 ## HTML5
 
-* Insertar un elemento multimedia de cada tipo: video, sonido, canvas y SVG.
+* Insertar un elemento multimedia de cada tipo: vídeo, sonido, canvas y SVG.
 
-* Se podrán utilizar las librerias Chartjs, D3.js, koolChart, Snap.svg o cualquier para incluir gráficas, animaciones, galería de imágenes  para canvas o SVG. 
+* Se podrán utilizar librerías tipo: Chartjs, D3.js, koolChart, Snap.svg... para incluir el elemento multimedia (gráficas, animaciones, galería de imágenes). 
 
-## Img Vectorial
+## Imagen Vectorial
 
 
-* Utilizar un software tipo inkscape para crear el logo vectorial al cual se le podrá aplicar alguna animación con Snap.svg o anime.js para cubrir el punto anterior.
+* Utilizar un software tipo Inkscape para crear el logo de la página al cual se le podrá aplicar animación con Snap.svg o anime.js.
