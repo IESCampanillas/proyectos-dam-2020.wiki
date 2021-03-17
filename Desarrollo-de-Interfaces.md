@@ -3,7 +3,7 @@
 
 ***
 
-# ## Requisitos mínimos
+# Requisitos mínimos
 
 Los criterios mínimos para el proyecto integrado en el módulo “Desarrollo de Interfaces” serán, crear una **Landing Page** como presentación del proyecto o descripción de la aplicación. La página deberá tener los siguientes requisitos:  
 
